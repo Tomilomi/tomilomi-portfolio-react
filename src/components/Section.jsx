@@ -1,8 +1,8 @@
 import styles from "./Section.module.css";
 
-export default function Section({ children }) {
+export default function Section({ children, id }) {
     return (
-        <section className={styles.section}>
+        <section id={id} className={styles.section}>
             {children}
         </section>
     );

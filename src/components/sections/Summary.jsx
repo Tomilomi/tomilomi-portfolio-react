@@ -7,9 +7,7 @@ export default function Summary({ t }) {
         <Section>
             <SectionTitle>{t.summary}</SectionTitle>
             <div className={styles.summary}>
-                <p dangerouslySetInnerHTML={{ __html: t.s1 }} />
-                <p dangerouslySetInnerHTML={{ __html: t.s2 }} />
-                <p dangerouslySetInnerHTML={{ __html: t.s3 }} />
+                <p>{t.about}</p>
             </div>
         </Section>
     );

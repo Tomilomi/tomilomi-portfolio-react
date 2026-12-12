@@ -1,48 +1,11 @@
-# Portfolio
+# Tomás Aparicio · Ingeniería en Sistemas
 
-This is my personal portfolio built with React.
-I created this project to showcase my work, experiment with different ideas, and improve my frontend skills.
+[Portafolio bilingüe](https://tomilomi.github.io) desarrollado con React, Vite y CSS Modules. Para desarrollo local, ejecutar `npm ci` y `npm run dev`.
 
-## Live Site
+## Actualización profesional bilingüe
 
-https://tomilomi.github.io
+El sitio prioriza la experiencia en consultoría y diseño de soluciones. Los casos personales ilustran moderación, separación de responsabilidades e integración cliente-servidor.
 
-## Tech Stack
+Para una futura conexión con CV Manager, componer resume-general en ambos idiomas en un entorno local. Proyectar solo los campos revisados de src/data/profile.json, conservando la distinción entre formación y práctica. Revisar por separado las traducciones de interfaz y los repositorios públicos. No copiar inventarios, credenciales ni directorios de salida completos.
 
-* React
-* Vite
-* React Router
-* CSS
-
-## Features
-
-* Responsive design
-* Project showcase section
-* Clean and simple UI
-* Fast performance with Vite
-
-## Deployment
-
-The project is automatically deployed using GitHub Actions.
-Every push to the main branch triggers a build and updates the live site.
-
-## Getting Started
-
-If you want to run it locally:
-
-```bash
-npm install
-npm run dev
-```
-
-## Build
-
-To create a production build:
-
-```bash
-npm run build
-```
-
-## Notes
-
-This portfolio is a work in progress. I keep updating it as I learn new things and build new projects.
+Generar los dos PDF desde el modelo filtrado con nombre, titular, perfil, correo profesional, LinkedIn y GitHub. Comprobar A4, texto, enlaces y ATS contra ese mismo modelo. Mantener la ruta histórica en español y el sufijo _en para inglés. Verificar con npm ci, npm run lint y npm run build. El flujo de main publica dist en Tomilomi/tomilomi.github.io.

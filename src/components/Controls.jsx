@@ -12,8 +12,8 @@ export default function Controls({ dark, toggleTheme, toggleLang, t }) {
 
             <a
                 className={`${styles.button} ${styles.pdfBtn}`}
-                href="/cv_aparicio_tomas.pdf"
-                download="cv_aparicio_tomas.pdf"
+                href={t.pdf}
+                download
             >
                 {t.downloadBtn}
             </a>

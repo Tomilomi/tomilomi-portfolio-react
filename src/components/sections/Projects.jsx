@@ -8,19 +8,15 @@ function ProjectCard({ project, t, index }) {
     return (
         <div className={`${styles.card} ${index % 2 === 0 ? styles.odd : styles.even}`}>
             <div className={styles.tape} />
-            <p className={styles.projectTitle}>{project.name}</p>
+            <h3 className={styles.projectTitle}>{project.name}</h3>
 
             <div className={styles.cardBody}>
-                {project.preview ? (
+                {project.preview && (
                     <img
                         src={project.preview}
-                        alt={project.name}
+                        alt="" loading="lazy"
                         className={styles.preview}
                     />
-                ) : (
-                    <div className={styles.placeholder}>
-                        NO PREVIEW AVAILABLE
-                    </div>
                 )}
 
                 <div className={styles.cardInfo}>
@@ -57,7 +53,7 @@ function ProjectCard({ project, t, index }) {
 
 export default function Projects({ t }) {
     return (
-        <Section>
+        <Section id="projects">
             <SectionTitle>{t.projects}</SectionTitle>
 
             {projects.map((project, i) => (

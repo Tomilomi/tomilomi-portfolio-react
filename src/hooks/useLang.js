@@ -1,8 +1,13 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 export function useLang() {
-    const [lang, setLang] = useState(() => localStorage.getItem("lang") || "en");
+    const [lang, setLang] = useState(() => localStorage.getItem("lang") === "es" ? "es" : "en");
     const [fading, setFading] = useState(false);
+
+    useEffect(() => {
+        document.documentElement.lang = lang;
+        document.title = lang === "es" ? "Tomás Aparicio | Ingeniería en Sistemas" : "Tomás Aparicio | Systems Engineering";
+    }, [lang]);
 
     const toggleLang = () => {
         setFading(true);

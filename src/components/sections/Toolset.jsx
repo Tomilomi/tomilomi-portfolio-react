@@ -1,4 +1,3 @@
-import { toolset } from "../../data/toolset";
 import Section from "../Section";
 import SectionTitle from "../ui/SectionTitle";
 import Tag from "../ui/Tag";
@@ -19,17 +18,12 @@ export default function Toolset({ t }) {
         <Section>
             <SectionTitle>{t.toolset}</SectionTitle>
 
-            <p className={styles.label}><strong>{t.languages}</strong></p>
-            <TagList items={toolset.languages} />
-
-            <p className={styles.label}><strong>{t.databases}</strong></p>
-            <TagList items={toolset.databases} />
-
-            <p className={styles.label}><strong>{t.stacks}</strong></p>
-            <TagList items={toolset.stacks} />
-
-            <p className={styles.label}><strong>{t.other}</strong></p>
-            <TagList items={toolset.other} />
+            {Object.entries(t.tools).map(([label, items]) => (
+                <div key={label}>
+                    <p className={styles.label}><strong>{label}</strong></p>
+                    <TagList items={items} />
+                </div>
+            ))}
         </Section>
     );
 }

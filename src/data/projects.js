@@ -1,5 +1,18 @@
 export const projects = [
     {
+        id: "chat-dotnet",
+        name: "Chat Collab",
+        keys: {
+            summary: "dotnetSummary",
+        },
+        preview: "https://raw.githubusercontent.com/Tomilomi/chat-collab-react/main/assets/login.png",
+        links: [
+            { labelKey: "backendRepo", url: "https://github.com/Tomilomi/chat-in-realtime-collab" },
+            { labelKey: "frontendRepo", url: "https://github.com/Tomilomi/chat-collab-react" },
+        ],
+        tags: [".NET", "ASP.NET Core", "SignalR", "PostgreSQL", "EF Core", "JWT", "React"],
+    },
+    {
         id: "chat-realtime",
         name: "Real Time Chat",
         keys: {
@@ -11,20 +24,6 @@ export const projects = [
             { labelKey: "frontendRepo", url: "https://github.com/Tomilomi/chat-react-front" },
         ],
         tags: ["Node.js", "Express", "React", "Sequelize", "SQL Server", "JWT", "Multer"],
-    },
-    {
-        id: "chat-dotnet",
-        name: "Chat Collab",
-        keys: {
-            summary: "dotnetSummary",
-        },
-        preview: "https://raw.githubusercontent.com/Tomilomi/chat-collab-react/main/assets/login.png",
-        links: [
-            { labelKey: "backendRepo", url: "https://github.com/Tomilomi/chat-in-realtime-collab" },
-            { labelKey: "frontendRepo", url: "https://github.com/Tomilomi/chat-collab-react" },
-            { labelKey: "demoLabel", url: "https://chat-collab-frontend.onrender.com" },
-        ],
-        tags: [".NET", "ASP.NET Core", "SignalR", "PostgreSQL", "EF Core", "JWT", "React"],
     },
     {
         id: "daily-cats",

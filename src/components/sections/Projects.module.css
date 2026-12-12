@@ -64,19 +64,7 @@
     border-radius: 2px;
 }
 
-.placeholder {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border: 1px dashed var(--accent);
-    color: var(--muted);
-    font-size: 0.85rem;
-    font-weight: 600;
-    letter-spacing: 1px;
-    border-radius: 2px;
-}
+.cardInfo:only-child { grid-column: 1 / -1; }
 
 .cardInfo {
     display: flex;

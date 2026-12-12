@@ -1,0 +1,290 @@
+{
+  "es": {
+    "subtitle": "Estudiante avanzado de Ingeniería en Sistemas\nConsultoría tecnológica y diseño de soluciones",
+    "about": "Estudiante avanzado de Ingeniería en Sistemas de Información, con experiencia en consultoría tecnológica y diseño de soluciones. Mi enfoque integra pensamiento sistémico, análisis cuantitativo y criterios técnicos y económicos para comprender necesidades organizacionales y fundamentar decisiones tecnológicas.",
+    "experience": [
+      {
+        "organization": "ZON",
+        "role": "Diseño de soluciones y estrategia tecnológica",
+        "period": "Octubre 2026 – Actualidad",
+        "status": "in_progress",
+        "description": "Proyecto de innovación tecnológica orientado a digitalizar procesos de medición de huella de carbono.",
+        "recognition": "Propuesta ganadora del Córdoba Open Challenge 2026.",
+        "responsibilities": [
+          "Relevamiento de necesidades y definición de requerimientos en colaboración con profesionales de ingeniería ambiental de ITEC.",
+          "Conceptualización del sistema, delimitación del alcance y planificación de su evolución.",
+          "Evaluación de alternativas tecnológicas y definición de decisiones arquitectónicas.",
+          "Participación en el análisis de viabilidad técnica y económica de la solución."
+        ]
+      },
+      {
+        "organization": "Goyave SRL",
+        "role": "Colaborador en consultoría tecnológica",
+        "period": "Enero 2025 – Julio 2026",
+        "modality": "Colaboración independiente en proyectos puntuales",
+        "description": "Consultoría tecnológica para una empresa de motocicletas y una constructora.",
+        "responsibilities": [
+          "Análisis de necesidades organizacionales y definición de requerimientos mediante reuniones con clientes.",
+          "Evaluación técnica y económica de alternativas de digitalización, considerando su adaptación a los procesos existentes.",
+          "Elaboración de recomendaciones funcionales y arquitectónicas para implementar una solución de comercio electrónico.",
+          "Diseño e implementación de una solución web para promoción inmobiliaria y captación de consultas comerciales."
+        ]
+      }
+    ],
+    "groups": {
+      "Consultoría y análisis de negocio": [
+        {
+          "name": "ingeniería de requerimientos",
+          "academic": false
+        },
+        {
+          "name": "evaluación de alternativas",
+          "academic": false
+        },
+        {
+          "name": "viabilidad técnico-económica",
+          "academic": false
+        }
+      ],
+      "Estrategia tecnológica y de producto": [
+        {
+          "name": "definición de alcance",
+          "academic": false
+        },
+        {
+          "name": "planificación de producto",
+          "academic": false
+        },
+        {
+          "name": "evaluación de soluciones",
+          "academic": false
+        }
+      ],
+      "Ingeniería de sistemas y software": [
+        {
+          "name": "arquitectura de software",
+          "academic": false
+        },
+        {
+          "name": "diseño de soluciones",
+          "academic": false
+        },
+        {
+          "name": "modelado de sistemas",
+          "academic": true
+        },
+        {
+          "name": "integración de sistemas",
+          "academic": true
+        }
+      ],
+      "Métodos cuantitativos": [
+        {
+          "name": "estadística",
+          "academic": true
+        },
+        {
+          "name": "investigación operativa",
+          "academic": true
+        },
+        {
+          "name": "optimización",
+          "academic": true
+        },
+        {
+          "name": "pronósticos",
+          "academic": true
+        },
+        {
+          "name": "simulación",
+          "academic": true
+        }
+      ]
+    },
+    "tools": {
+      "Lenguajes": [
+        "Java",
+        "Python",
+        "JavaScript",
+        "C#",
+        "SQL",
+        "Bash"
+      ],
+      "Desarrollo e integración": [
+        "Spring Boot",
+        ".NET",
+        "Node.js",
+        "React",
+        "REST APIs"
+      ],
+      "Bases de datos": [
+        "PostgreSQL",
+        "MySQL",
+        "SQLite",
+        "Redis",
+        "SQL Server"
+      ],
+      "Infraestructura y herramientas": [
+        "Excel",
+        "Linux",
+        "Docker",
+        "Git",
+        "Maven"
+      ]
+    },
+    "edu1": "Universidad Tecnológica Nacional — Facultad Regional Córdoba",
+    "edu2": "Ingeniería en Sistemas de Información — 4.º año",
+    "interests": [
+      "Arquitectura de software",
+      "Consultoría y estrategia tecnológica",
+      "Sostenibilidad y Green Software",
+      "DevOps"
+    ],
+    "lang1": "Español — Nativo",
+    "lang2": "Inglés — Intermedio"
+  },
+  "en": {
+    "subtitle": "Systems Engineering Student\nTechnology Consulting & Solution Design",
+    "about": "Advanced Information Systems Engineering student with experience in technology consulting and solution design. My approach combines systems thinking, quantitative analysis, and technical and economic criteria to understand organizational needs and support technology decisions.",
+    "experience": [
+      {
+        "organization": "ZON",
+        "role": "Solution Design and Technology Strategy",
+        "period": "October 2026 – Present",
+        "status": "in_progress",
+        "description": "Technology innovation project focused on digitizing carbon footprint measurement processes.",
+        "recognition": "Winning proposal at Córdoba Open Challenge 2026.",
+        "responsibilities": [
+          "Gathering needs and defining requirements with environmental engineering professionals from ITEC.",
+          "System conceptualization, scope definition, and planning its evolution.",
+          "Assessing technology alternatives and making architectural decisions.",
+          "Contributing to the technical and economic feasibility analysis of the solution."
+        ]
+      },
+      {
+        "organization": "Goyave SRL",
+        "role": "Technology Consulting Contributor",
+        "period": "January 2025 – July 2026",
+        "modality": "Independent collaboration on specific projects",
+        "description": "Technology consulting for a motorcycle company and a construction company.",
+        "responsibilities": [
+          "Analyzed organizational needs and defined requirements through client meetings.",
+          "Evaluated technical and economic alternatives for digitization, considering fit with existing processes.",
+          "Prepared functional and architectural recommendations for implementing an e-commerce solution.",
+          "Designed and implemented a website solution for real estate promotion and sales inquiries."
+        ]
+      }
+    ],
+    "groups": {
+      "Consulting and Business Analysis": [
+        {
+          "name": "requirements engineering",
+          "academic": false
+        },
+        {
+          "name": "alternative assessment",
+          "academic": false
+        },
+        {
+          "name": "technical and economic feasibility",
+          "academic": false
+        }
+      ],
+      "Technology and Product Strategy": [
+        {
+          "name": "scope definition",
+          "academic": false
+        },
+        {
+          "name": "product planning",
+          "academic": false
+        },
+        {
+          "name": "solution assessment",
+          "academic": false
+        }
+      ],
+      "Systems and Software Engineering": [
+        {
+          "name": "software architecture",
+          "academic": false
+        },
+        {
+          "name": "solution design",
+          "academic": false
+        },
+        {
+          "name": "systems modeling",
+          "academic": true
+        },
+        {
+          "name": "systems integration",
+          "academic": true
+        }
+      ],
+      "Quantitative Methods": [
+        {
+          "name": "statistics",
+          "academic": true
+        },
+        {
+          "name": "operations research",
+          "academic": true
+        },
+        {
+          "name": "optimization",
+          "academic": true
+        },
+        {
+          "name": "forecasting",
+          "academic": true
+        },
+        {
+          "name": "simulation",
+          "academic": true
+        }
+      ]
+    },
+    "tools": {
+      "Languages": [
+        "Java",
+        "Python",
+        "JavaScript",
+        "C#",
+        "SQL",
+        "Bash"
+      ],
+      "Development and Integration": [
+        "Spring Boot",
+        ".NET",
+        "Node.js",
+        "React",
+        "REST APIs"
+      ],
+      "Databases": [
+        "PostgreSQL",
+        "MySQL",
+        "SQLite",
+        "Redis",
+        "SQL Server"
+      ],
+      "Infrastructure and Tools": [
+        "Excel",
+        "Linux",
+        "Docker",
+        "Git",
+        "Maven"
+      ]
+    },
+    "edu1": "National Technological University — Córdoba Regional Faculty",
+    "edu2": "Information Systems Engineering — 4th Year",
+    "interests": [
+      "Software architecture",
+      "Technology consulting and strategy",
+      "Sustainability and Green Software",
+      "DevOps"
+    ],
+    "lang1": "Spanish — Native",
+    "lang2": "English — Intermediate"
+  }
+}

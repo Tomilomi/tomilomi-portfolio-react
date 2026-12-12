@@ -3,6 +3,7 @@ import sakanaImg from "../assets/saber.webp";
 
 export function useSakana(rootId) {
     useEffect(() => {
+        if (window.matchMedia("(max-width: 1280px), (prefers-reduced-motion: reduce)").matches) return;
         const cssId = "sakana-css";
         if (!document.getElementById(cssId)) {
             const link = document.createElement("link");
