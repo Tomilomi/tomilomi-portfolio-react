@@ -1,37 +1,39 @@
 import { useEffect } from "react";
-import sakanaImg from "../assets/saber.webp";
 
-export function useSakana(rootId) {
+export function useSakana(rootId, sakanaImg) {
     useEffect(() => {
-        if (window.matchMedia("(max-width: 1280px), (prefers-reduced-motion: reduce)").matches) return;
-        const cssId = "sakana-css";
-        if (!document.getElementById(cssId)) {
-            const link = document.createElement("link");
-            link.id = cssId;
-            link.rel = "stylesheet";
-            link.href = "https://cdn.jsdelivr.net/npm/sakana-widget@2.7.0/lib/sakana.min.css";
-            document.head.appendChild(link);
+        if (!sakanaImg) return;
+        const root = document.getElementById(rootId);
+        const hidden = window.matchMedia("(max-width: 1280px), (prefers-reduced-motion: reduce)");
+        let widget;
+
+        function stop() {
+            widget?.unmount();
+            widget = undefined;
         }
 
-        const init = () => {
-            const root = document.getElementById(rootId);
-            if (!root || !window.SakanaWidget) return;
-            root.innerHTML = "";
-            const char = window.SakanaWidget.getCharacter("takina");
+        function sync() {
+            if (hidden.matches) return stop();
+            if (widget || !root) return;
+            const Sakana = window.SakanaWidget;
+            if (!Sakana) {
+                console.error("Sakana 2.7.0 no está disponible en la preview local.");
+                return;
+            }
+            const char = Sakana.getCharacter("takina");
             char.image = sakanaImg;
-            window.SakanaWidget.registerCharacter("custom", char);
-            new window.SakanaWidget({ character: "custom", draggable: true, controls: false }).mount(`#${rootId}`);
-        };
-
-        const scriptId = "sakana-js";
-        if (window.SakanaWidget) {
-            init();
-        } else if (!document.getElementById(scriptId)) {
-            const script = document.createElement("script");
-            script.id = scriptId;
-            script.src = "https://cdn.jsdelivr.net/npm/sakana-widget@2.7.0/lib/sakana.min.js";
-            script.onload = init;
-            document.body.appendChild(script);
+            Sakana.registerCharacter("custom", char);
+            // Sakana reemplaza su nodo de montaje. React conserva el contenedor exterior.
+            const target = document.createElement("div");
+            root.replaceChildren(target);
+            widget = new Sakana({ character: "custom", draggable: true, controls: false }).mount(target);
         }
-    }, [rootId]);
+
+        hidden.addEventListener("change", sync);
+        sync();
+        return () => {
+            hidden.removeEventListener("change", sync);
+            stop();
+        };
+    }, [rootId, sakanaImg]);
 }

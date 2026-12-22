@@ -1,0 +1,82 @@
+[
+  {
+    "file": "paper-1.webp",
+    "ink": "#90275e",
+    "tint": "#eeb6ae"
+  },
+  {
+    "file": "paper-2.webp",
+    "ink": "#26494a",
+    "tint": "#b4aa98"
+  },
+  {
+    "file": "paper-3.webp",
+    "ink": "#153845",
+    "tint": "#da9e63"
+  },
+  {
+    "file": "paper-4.webp",
+    "ink": "#474646",
+    "tint": "#969696"
+  },
+  {
+    "file": "paper-5.webp",
+    "ink": "#2d3726",
+    "tint": "#ceb591"
+  },
+  {
+    "file": "paper-6.webp",
+    "ink": "#554850",
+    "tint": "#d58189"
+  },
+  {
+    "file": "paper-7.webp",
+    "ink": "#352519",
+    "tint": "#ef8e4c"
+  },
+  {
+    "file": "paper-8.webp",
+    "ink": "#23374d",
+    "tint": "#be9d48"
+  },
+  {
+    "file": "paper-9.webp",
+    "ink": "#59191a",
+    "tint": "#dd955a"
+  },
+  {
+    "file": "paper-10.webp",
+    "ink": "#10162b",
+    "tint": "#ec67a2"
+  },
+  {
+    "file": "paper-11.webp",
+    "ink": "#3a3a47",
+    "tint": "#99d2fa"
+  },
+  {
+    "file": "paper-12.webp",
+    "ink": "#394758",
+    "tint": "#d5a11c"
+  },
+  {
+    "file": "paper-13.webp",
+    "ink": "#305ab3",
+    "tint": "#b1b1b2"
+  },
+  {
+    "file": "paper-14.webp",
+    "ink": "#260902",
+    "tint": "#eab871"
+  },
+  {
+    "file": "paper-15.webp",
+    "ink": "#604b50",
+    "tint": "#cc7589"
+  },
+  {
+    "file": "paper-16.webp",
+    "ink": "#384856",
+    "tint": "#4eb3fe"
+  }
+]

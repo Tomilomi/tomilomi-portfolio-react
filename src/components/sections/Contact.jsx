@@ -1,40 +1,18 @@
-import { downloads } from "../../data/downloads";
-import Section from "../Section";
-import SectionTitle from "../ui/SectionTitle";
-import { EmailIcon, LinkedInIcon, GitHubIcon } from "../ui/Icons";
-import styles from "./Contact.module.css";
+import {useState} from 'react'
+import {downloads} from '../../data/downloads'
+import {EmailIcon,LinkedInIcon,GitHubIcon} from '../ui/Icons'
 
-export default function Contact({ t }) {
-    return (
-        <Section id="contact">
-            <SectionTitle>{t.contact}</SectionTitle>
-            <div className={styles.contact}>
-                <span className={styles.item}>
-                    <EmailIcon className={styles.icon} />
-                    <span className={styles.label}>Email </span>
-                    <a href="mailto:tomasmgoyenecheap@gmail.com">tomasmgoyenecheap@gmail.com</a>
-                </span>
-
-                <span className={styles.item}>
-                    <LinkedInIcon className={styles.icon} />
-                    <span className={styles.label}>LinkedIn </span>
-                    <a href="https://www.linkedin.com/in/tomas-aparicio/" target="_blank" rel="noreferrer">
-                        tomas-aparicio
-                    </a>
-                </span>
-
-                <span className={styles.item}>
-                    <GitHubIcon className={styles.icon} />
-                    <span className={styles.label}>GitHub </span>
-                    <a href="https://github.com/Tomilomi" target="_blank" rel="noreferrer">
-                        Tomilomi
-                    </a>
-                </span>
-            </div>
-            <div className="downloads">
-                <a href={downloads.es} download lang="es">CV · Español (PDF)</a>
-                <a href={downloads.en} download lang="en">Résumé · English (PDF)</a>
-            </div>
-        </Section>
-    );
+export default function Contacts({t,lang,stamp}) {
+  const [press,mark] = useState(0)
+  return <section id="contact">
+    <h2>{t.contact}</h2>
+    <a href="mailto:tomasmgoyenecheap@gmail.com"><EmailIcon/>tomasmgoyenecheap@gmail.com</a>
+    <a href="https://www.linkedin.com/in/tomas-aparicio/"><LinkedInIcon/>LinkedIn · tomas-aparicio</a>
+    <a href="https://github.com/Tomilomi"><GitHubIcon/>GitHub · Tomilomi</a>
+    <a className="pdf" href={downloads[lang]} download onClick={stamp ? ()=>mark(n=>n+1) : undefined}>
+      <span aria-hidden="true">↓</span> {t.downloadBtn}
+      {stamp && press>0 && <span key={press} className="cv-print" aria-hidden="true"
+        data-label={lang==='es'?'CV · DESCARGA':'CV · DOWNLOAD'} onAnimationEnd={()=>mark(0)}/>}
+    </a>
+  </section>
 }

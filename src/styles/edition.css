@@ -1,0 +1,23 @@
+/* Edición aprobada. Las variables son proporciones salvo las distancias en px. */
+#root > [data-interactive] {
+  --type-scale:1; --leading:1.55; --space-scale:1; --variety:.65;
+  --level:.58; --strength:1; --rate:1; --tear:.8; --print:.42;
+  --overlap:.6; --fiber:.45; --fold:.4; --marker:.65;
+}
+#root main {
+  --scrap-irregularity:0.7;
+  --scrap-asymmetry:0.88;
+  --scrap-overlap:0.35;
+  --scrap-rotation:0.45;
+  --scrap-materials:0.88;
+  --scrap-density:0.45;
+  --scrap-fragmentation:0.8;
+  --scrap-halftone:0.36;
+  --scrap-negative:0.58;
+  --ink-strength:.74; --stamp-strength:.88;
+  --arrow:url('./margin-arrow.svg');
+}
+#root main .spread {
+  --section-space:14px; --column-space:24px; --inset-extra:4px;
+  --content-extra:4px; --stagger:18px;
+}

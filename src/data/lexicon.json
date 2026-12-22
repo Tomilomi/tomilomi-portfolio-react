@@ -1,0 +1,1403 @@
+[
+  {
+    "id": "onirico",
+    "word": "onírico",
+    "language": "es",
+    "category": {
+      "es": "adjetivo",
+      "en": "adjective"
+    },
+    "definition": {
+      "es": "Propio de los sueños.",
+      "en": "Belonging to the world of dreams."
+    },
+    "source": "https://dle.rae.es/on%C3%ADrico"
+  },
+  {
+    "id": "inefable",
+    "word": "inefable",
+    "language": "es",
+    "category": {
+      "es": "adjetivo",
+      "en": "adjective"
+    },
+    "definition": {
+      "es": "Que las palabras no alcanzan a expresar.",
+      "en": "Beyond what words can convey."
+    },
+    "source": "https://dle.rae.es/inefable"
+  },
+  {
+    "id": "sempiterno",
+    "word": "sempiterno",
+    "language": "es",
+    "category": {
+      "es": "adjetivo",
+      "en": "adjective"
+    },
+    "definition": {
+      "es": "Que tuvo un comienzo y no tendrá fin.",
+      "en": "Having a beginning but no end."
+    },
+    "source": "https://dle.rae.es/sempiterno"
+  },
+  {
+    "id": "arrebol",
+    "word": "arrebol",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Rojo que el sol enciende en las nubes.",
+      "en": "The red glow of clouds lit by the sun."
+    },
+    "source": "https://dle.rae.es/arrebol"
+  },
+  {
+    "id": "ataraxia",
+    "word": "ataraxia",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Serenidad del ánimo que nada altera.",
+      "en": "A state of undisturbed calm."
+    },
+    "source": "https://dle.rae.es/ataraxia"
+  },
+  {
+    "id": "numinoso",
+    "word": "numinoso",
+    "language": "es",
+    "category": {
+      "es": "adjetivo",
+      "en": "adjective"
+    },
+    "definition": {
+      "es": "Relacionado con la manifestación de un poder sagrado o mágico.",
+      "en": "Relating to the presence of a sacred or magical power."
+    },
+    "source": "https://dle.rae.es/numinoso"
+  },
+  {
+    "id": "palimpsesto",
+    "word": "palimpsesto",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Manuscrito en el que aún se adivina una escritura borrada.",
+      "en": "A manuscript that still bears traces of erased writing."
+    },
+    "source": "https://dle.rae.es/palimpsesto"
+  },
+  {
+    "id": "inmarcesible",
+    "word": "inmarcesible",
+    "language": "es",
+    "category": {
+      "es": "adjetivo",
+      "en": "adjective"
+    },
+    "definition": {
+      "es": "Que no llega a marchitarse.",
+      "en": "That never withers."
+    },
+    "source": "https://dle.rae.es/inmarcesible"
+  },
+  {
+    "id": "lontananza",
+    "word": "lontananza",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Plano de una pintura que parece más lejano.",
+      "en": "The part of a painting that appears farthest away."
+    },
+    "source": "https://dle.rae.es/lontananza"
+  },
+  {
+    "id": "epifania",
+    "word": "epifanía",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Aparición de algo que se revela.",
+      "en": "A moment when something is revealed."
+    },
+    "source": "https://dle.rae.es/epifan%C3%ADa"
+  },
+  {
+    "id": "hierofania",
+    "word": "hierofanía",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Manifestación de lo sagrado en algo cotidiano.",
+      "en": "The appearance of the sacred in an ordinary thing."
+    },
+    "source": "https://dle.rae.es/hierofan%C3%ADa"
+  },
+  {
+    "id": "apofenia",
+    "word": "apofenia",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Percepción de vínculos entre hechos sin relación lógica.",
+      "en": "Seeing connections between logically unrelated events."
+    },
+    "source": "https://dicciomed.usal.es/palabra/apofenia"
+  },
+  {
+    "id": "aporia",
+    "word": "aporía",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Dificultad que el razonamiento no consigue resolver.",
+      "en": "A difficulty that reasoning cannot resolve."
+    },
+    "source": "https://dle.rae.es/apor%C3%ADa"
+  },
+  {
+    "id": "alborada",
+    "word": "alborada",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Hora en que asoma la primera luz del día.",
+      "en": "The hour when daylight first appears."
+    },
+    "source": "https://dle.rae.es/alborada"
+  },
+  {
+    "id": "crepusculo",
+    "word": "crepúsculo",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Claridad que precede a la salida del sol o sigue a su puesta.",
+      "en": "The light before sunrise or after sunset."
+    },
+    "source": "https://dle.rae.es/crep%C3%BAsculo"
+  },
+  {
+    "id": "salobre",
+    "word": "salobre",
+    "language": "es",
+    "category": {
+      "es": "adjetivo",
+      "en": "adjective"
+    },
+    "definition": {
+      "es": "Que tiene cierto sabor a sal.",
+      "en": "Having a slightly salty taste."
+    },
+    "source": "https://dle.rae.es/salobre"
+  },
+  {
+    "id": "umbria",
+    "word": "umbría",
+    "language": "es",
+    "category": {
+      "es": "adjetivo",
+      "en": "adjective"
+    },
+    "definition": {
+      "es": "Dicho de una zona a la que apenas llega el sol.",
+      "en": "Describing a place that gets little sunlight."
+    },
+    "source": "https://dle.rae.es/umbr%C3%ADa"
+  },
+  {
+    "id": "solana",
+    "word": "solana",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Terreno que mira hacia el sol.",
+      "en": "A stretch of land facing the sun."
+    },
+    "source": "https://dle.rae.es/solana"
+  },
+  {
+    "id": "alcor",
+    "word": "alcor",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Elevación pequeña del terreno.",
+      "en": "A low rise in the land."
+    },
+    "source": "https://dle.rae.es/alcor"
+  },
+  {
+    "id": "carcava",
+    "word": "cárcava",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Surco profundo que abre el agua al correr.",
+      "en": "A deep channel cut by running water."
+    },
+    "source": "https://dle.rae.es/c%C3%A1rcava"
+  },
+  {
+    "id": "soto",
+    "word": "soto",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Paraje donde crecen juntos árboles y arbustos.",
+      "en": "A patch of land thick with trees and shrubs."
+    },
+    "source": "https://dle.rae.es/soto"
+  },
+  {
+    "id": "fronda",
+    "word": "fronda",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Espesura que forman las ramas y las hojas.",
+      "en": "A dense mass of branches and leaves."
+    },
+    "source": "https://dle.rae.es/fronda"
+  },
+  {
+    "id": "broza",
+    "word": "broza",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Restos de hojas, ramas y corteza que se acumulan en el suelo.",
+      "en": "Plant debris such as fallen leaves, twigs and bark."
+    },
+    "source": "https://dle.rae.es/broza"
+  },
+  {
+    "id": "regato",
+    "word": "regato",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Curso de agua pequeño y estrecho.",
+      "en": "A small, narrow stream."
+    },
+    "source": "https://dle.rae.es/regato"
+  },
+  {
+    "id": "remanso",
+    "word": "remanso",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Tramo donde la corriente del agua se aquieta.",
+      "en": "A stretch of water where the current slows."
+    },
+    "source": "https://dle.rae.es/remanso"
+  },
+  {
+    "id": "meandro",
+    "word": "meandro",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Curva que traza un río en su recorrido.",
+      "en": "A bend in the course of a river."
+    },
+    "source": "https://dle.rae.es/meandro"
+  },
+  {
+    "id": "estuario",
+    "word": "estuario",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Boca ensanchada de un río donde la corriente se encuentra con la marea.",
+      "en": "A widening river mouth where the current meets the tide."
+    },
+    "source": "https://dle.rae.es/estuario"
+  },
+  {
+    "id": "pleamar",
+    "word": "pleamar",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Momento en que la marea alcanza su nivel más alto.",
+      "en": "The point at which the tide reaches its highest level."
+    },
+    "source": "https://dle.rae.es/pleamar"
+  },
+  {
+    "id": "bajamar",
+    "word": "bajamar",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Momento en que el mar acaba de retirarse con la marea.",
+      "en": "The point at which the tide has receded farthest."
+    },
+    "source": "https://dle.rae.es/bajamar"
+  },
+  {
+    "id": "bajio",
+    "word": "bajío",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Elevación del fondo que deja poca agua para navegar.",
+      "en": "A rise in the bed of a waterway that makes passage shallow."
+    },
+    "source": "https://dle.rae.es/baj%C3%ADo"
+  },
+  {
+    "id": "rompiente",
+    "word": "rompiente",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Lugar donde las olas chocan y se deshacen.",
+      "en": "A place where waves strike and break."
+    },
+    "source": "https://dle.rae.es/rompiente"
+  },
+  {
+    "id": "bruma",
+    "word": "bruma",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Niebla que se forma, sobre todo, encima del mar.",
+      "en": "Mist that forms especially over the sea."
+    },
+    "source": "https://dle.rae.es/bruma"
+  },
+  {
+    "id": "cendal",
+    "word": "cendal",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Tejido tan fino que deja pasar la luz.",
+      "en": "A fabric so fine that light passes through it."
+    },
+    "source": "https://dle.rae.es/cendal"
+  },
+  {
+    "id": "calima",
+    "word": "calima",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Velo de polvo o arena en el aire que enturbia la vista.",
+      "en": "Airborne dust or sand that obscures the view."
+    },
+    "source": "https://dle.rae.es/calima"
+  },
+  {
+    "id": "relente",
+    "word": "relente",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Humedad que se siente al aire libre en noches despejadas.",
+      "en": "Dampness felt outdoors on clear nights."
+    },
+    "source": "https://dle.rae.es/relente"
+  },
+  {
+    "id": "cencellada",
+    "word": "cencellada",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Nombre regional de la escarcha.",
+      "en": "A regional name for frost."
+    },
+    "source": "https://dle.rae.es/cencellada"
+  },
+  {
+    "id": "aljofar",
+    "word": "aljófar",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Perla de contorno irregular, por lo común pequeña.",
+      "en": "An irregularly shaped pearl, usually small."
+    },
+    "source": "https://dle.rae.es/alj%C3%B3far"
+  },
+  {
+    "id": "ventisca",
+    "word": "ventisca",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Temporal de viento que a veces arrastra nieve.",
+      "en": "A windstorm that may carry snow."
+    },
+    "source": "https://dle.rae.es/ventisca"
+  },
+  {
+    "id": "garua",
+    "word": "garúa",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Lluvia de gotas diminutas que caen con suavidad.",
+      "en": "A gentle fall of very fine rain."
+    },
+    "source": "https://dle.rae.es/gar%C3%BAa"
+  },
+  {
+    "id": "cellisca",
+    "word": "cellisca",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Lluvia y nieve menuda que el viento lanza con fuerza.",
+      "en": "Rain and fine snow driven by a strong wind."
+    },
+    "source": "https://dle.rae.es/cellisca"
+  },
+  {
+    "id": "canicula",
+    "word": "canícula",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Época en que el calor del año alcanza su máximo.",
+      "en": "The hottest stretch of the year."
+    },
+    "source": "https://dle.rae.es/can%C3%ADcula"
+  },
+  {
+    "id": "fulgor",
+    "word": "fulgor",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Brillo intenso que despide algo.",
+      "en": "A vivid radiance given off by something."
+    },
+    "source": "https://dle.rae.es/fulgor"
+  },
+  {
+    "id": "centella",
+    "word": "centella",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Persona o cosa que se mueve con extraordinaria rapidez.",
+      "en": "Someone or something that moves with remarkable speed."
+    },
+    "source": "https://dle.rae.es/centella"
+  },
+  {
+    "id": "rielar",
+    "word": "rielar",
+    "language": "es",
+    "category": {
+      "es": "verbo",
+      "en": "verb"
+    },
+    "definition": {
+      "es": "Temblar, como la luz reflejada en el agua.",
+      "en": "To quiver like light reflected on water."
+    },
+    "source": "https://dle.rae.es/rielar"
+  },
+  {
+    "id": "penumbra",
+    "word": "penumbra",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Media luz en que se confunden claridad y sombra.",
+      "en": "Dim light where brightness and shadow blend."
+    },
+    "source": "https://dle.rae.es/penumbra"
+  },
+  {
+    "id": "claroscuro",
+    "word": "claroscuro",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Contraste marcado de luz y sombra en una pintura.",
+      "en": "A sharp contrast of light and shade in a painting."
+    },
+    "source": "https://dle.rae.es/claroscuro"
+  },
+  {
+    "id": "iridiscencia",
+    "word": "iridiscencia",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Reflejo que despliega los colores del arcoíris.",
+      "en": "A sheen that shows the colours of the rainbow."
+    },
+    "source": "https://dle.rae.es/iridiscencia"
+  },
+  {
+    "id": "reverberacion",
+    "word": "reverberación",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Persistencia de un sonido al reflejarse en un recinto.",
+      "en": "Sound that lingers as it reflects around a room."
+    },
+    "source": "https://dle.rae.es/reverberaci%C3%B3n"
+  },
+  {
+    "id": "espejismo",
+    "word": "espejismo",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Imagen engañosa que produce la luz al cruzar capas de aire de distinta densidad.",
+      "en": "An illusion caused by light passing through layers of air of different densities."
+    },
+    "source": "https://dle.rae.es/espejismo"
+  },
+  {
+    "id": "halo",
+    "word": "halo",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Anillo de luz que puede rodear al sol o a la luna.",
+      "en": "A ring of light that can surround the sun or moon."
+    },
+    "source": "https://dle.rae.es/halo"
+  },
+  {
+    "id": "vislumbre",
+    "word": "vislumbre",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Luz débil que apenas se distingue a lo lejos.",
+      "en": "A faint gleam barely visible in the distance."
+    },
+    "source": "https://dle.rae.es/vislumbre"
+  },
+  {
+    "id": "escorzo",
+    "word": "escorzo",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Representación de una figura que parece acortarse por la perspectiva.",
+      "en": "A depiction in which perspective makes a figure look shorter."
+    },
+    "source": "https://dle.rae.es/escorzo"
+  },
+  {
+    "id": "matiz",
+    "word": "matiz",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Detalle sutil que da un carácter propio a algo.",
+      "en": "A subtle detail that gives something its character."
+    },
+    "source": "https://dle.rae.es/matiz"
+  },
+  {
+    "id": "albura",
+    "word": "albura",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Capa de madera viva que se encuentra bajo la corteza.",
+      "en": "The layer of living wood beneath the bark."
+    },
+    "source": "https://dle.rae.es/albura"
+  },
+  {
+    "id": "estiaje",
+    "word": "estiaje",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Nivel mínimo que alcanza un río en cierta época del año.",
+      "en": "The seasonal low point of a river."
+    },
+    "source": "https://dle.rae.es/estiaje"
+  },
+  {
+    "id": "hipalage",
+    "word": "hipálage",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Figura que desplaza un calificativo a otra palabra de la frase.",
+      "en": "A figure of speech that shifts a modifier to another word in the phrase."
+    },
+    "source": "https://dle.rae.es/hip%C3%A1lage"
+  },
+  {
+    "id": "efluvio",
+    "word": "efluvio",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Emanación de partículas muy finas.",
+      "en": "A release of extremely fine particles."
+    },
+    "source": "https://dle.rae.es/efluvio"
+  },
+  {
+    "id": "anoranza",
+    "word": "añoranza",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Nostalgia por algo o alguien ausente.",
+      "en": "Longing for someone or something absent."
+    },
+    "source": "https://dle.rae.es/a%C3%B1oranza"
+  },
+  {
+    "id": "desasosiego",
+    "word": "desasosiego",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Inquietud que impide estar en calma.",
+      "en": "A restlessness that makes it hard to feel at ease."
+    },
+    "source": "https://dle.rae.es/desasosiego"
+  },
+  {
+    "id": "congoja",
+    "word": "congoja",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Angustia que oprime el ánimo.",
+      "en": "A heavy feeling of distress."
+    },
+    "source": "https://dle.rae.es/congoja"
+  },
+  {
+    "id": "alborozo",
+    "word": "alborozo",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Alegría de intensidad extraordinaria.",
+      "en": "An unusually intense feeling of delight."
+    },
+    "source": "https://dle.rae.es/alborozo"
+  },
+  {
+    "id": "anagnorisis",
+    "word": "anagnórisis",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Momento en que un personaje reconoce la identidad de otro.",
+      "en": "The moment a character discovers who another character is."
+    },
+    "source": "https://dle.rae.es/anagn%C3%B3risis"
+  },
+  {
+    "id": "ecfrasis",
+    "word": "écfrasis",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Descripción verbal minuciosa de una obra de arte.",
+      "en": "A detailed portrayal of an artwork in words."
+    },
+    "source": "https://dle.rae.es/%C3%A9cfrasis"
+  },
+  {
+    "id": "arrobo",
+    "word": "arrobo",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Estado en que algo cautiva por entero los sentidos.",
+      "en": "A state of being utterly captivated."
+    },
+    "source": "https://dle.rae.es/arrobo"
+  },
+  {
+    "id": "melancolia",
+    "word": "melancolía",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Tristeza honda y tranquila que perdura.",
+      "en": "A quiet, deep sadness that lingers."
+    },
+    "source": "https://dle.rae.es/melancol%C3%ADa"
+  },
+  {
+    "id": "estupor",
+    "word": "estupor",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Asombro que deja a alguien desconcertado.",
+      "en": "Astonishment that leaves someone bewildered."
+    },
+    "source": "https://dle.rae.es/estupor"
+  },
+  {
+    "id": "pasmo",
+    "word": "pasmo",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Sorpresa tan intensa que suspende por un instante el pensamiento.",
+      "en": "Amazement so strong that thought briefly stands still."
+    },
+    "source": "https://dle.rae.es/pasmo"
+  },
+  {
+    "id": "hastio",
+    "word": "hastío",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Cansancio o rechazo que algo llega a provocar.",
+      "en": "A sense of weariness or aversion brought on by something."
+    },
+    "source": "https://dle.rae.es/hast%C3%ADo"
+  },
+  {
+    "id": "zozobra",
+    "word": "zozobra",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Inquietud ante un peligro o un mal que ya se padece.",
+      "en": "Unease over a threat or a hardship already felt."
+    },
+    "source": "https://dle.rae.es/zozobra"
+  },
+  {
+    "id": "zahori",
+    "word": "zahorí",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Persona que descubre lo que a otros se les escapa.",
+      "en": "A perceptive person who notices what others miss."
+    },
+    "source": "https://dle.rae.es/zahor%C3%AD"
+  },
+  {
+    "id": "querencia",
+    "word": "querencia",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Inclinación a volver al lugar donde se ha vivido.",
+      "en": "An urge to return to a place where one has lived."
+    },
+    "source": "https://dle.rae.es/querencia"
+  },
+  {
+    "id": "lucidez",
+    "word": "lucidez",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Claridad al razonar o al expresar una idea.",
+      "en": "Clarity in thinking or expressing an idea."
+    },
+    "source": "https://dle.rae.es/lucidez"
+  },
+  {
+    "id": "conjetura",
+    "word": "conjetura",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Juicio que se forma a partir de indicios.",
+      "en": "A tentative conclusion drawn from clues."
+    },
+    "source": "https://dle.rae.es/conjetura"
+  },
+  {
+    "id": "discernimiento",
+    "word": "discernimiento",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Capacidad de reconocer qué distingue una cosa de otra.",
+      "en": "The ability to tell one thing from another."
+    },
+    "source": "https://dle.rae.es/discernimiento"
+  },
+  {
+    "id": "intuicion",
+    "word": "intuición",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Comprensión inmediata que no requiere razonar paso a paso.",
+      "en": "Immediate understanding without step-by-step reasoning."
+    },
+    "source": "https://dle.rae.es/intuici%C3%B3n"
+  },
+  {
+    "id": "paradoja",
+    "word": "paradoja",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Idea o hecho que parece desafiar la lógica.",
+      "en": "An idea or event that seems to defy logic."
+    },
+    "source": "https://dle.rae.es/paradoja"
+  },
+  {
+    "id": "heuristica",
+    "word": "heurística",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Método para investigar y hacer descubrimientos.",
+      "en": "A method of inquiry and discovery."
+    },
+    "source": "https://dle.rae.es/heur%C3%ADstica"
+  },
+  {
+    "id": "sofisma",
+    "word": "sofisma",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Razonamiento falso que parece convincente.",
+      "en": "A false argument that sounds convincing."
+    },
+    "source": "https://dle.rae.es/sofisma"
+  },
+  {
+    "id": "aporetico",
+    "word": "aporético",
+    "language": "es",
+    "category": {
+      "es": "adjetivo",
+      "en": "adjective"
+    },
+    "definition": {
+      "es": "Que plantea o se refiere a una dificultad racional sin solución.",
+      "en": "Relating to a problem that defies rational solution."
+    },
+    "source": "https://dle.rae.es/apor%C3%A9tico"
+  },
+  {
+    "id": "silogismo",
+    "word": "silogismo",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Razonamiento cuya conclusión se sigue necesariamente de dos premisas.",
+      "en": "An argument whose conclusion follows necessarily from two premises."
+    },
+    "source": "https://dle.rae.es/silogismo"
+  },
+  {
+    "id": "axioma",
+    "word": "axioma",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Principio que se acepta sin exigir una demostración.",
+      "en": "A principle accepted without requiring proof."
+    },
+    "source": "https://dle.rae.es/axioma"
+  },
+  {
+    "id": "entelequia",
+    "word": "entelequia",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Cosa que solo existe en la imaginación.",
+      "en": "Something that exists only in the imagination."
+    },
+    "source": "https://dle.rae.es/entelequia"
+  },
+  {
+    "id": "quimera",
+    "word": "quimera",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Algo imposible que la imaginación presenta como realizable.",
+      "en": "Something impossible that imagination makes seem attainable."
+    },
+    "source": "https://dle.rae.es/quimera"
+  },
+  {
+    "id": "utopia",
+    "word": "utopía",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Proyecto ideal que parece muy difícil de realizar.",
+      "en": "An ideal plan that seems very difficult to achieve."
+    },
+    "source": "https://dle.rae.es/utop%C3%ADa"
+  },
+  {
+    "id": "reminiscencia",
+    "word": "reminiscencia",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Recuerdo que vuelve cuando parecía casi olvidado.",
+      "en": "A memory that resurfaces after nearly fading away."
+    },
+    "source": "https://dle.rae.es/reminiscencia"
+  },
+  {
+    "id": "alegoria",
+    "word": "alegoría",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Relato o imagen que representa otra realidad.",
+      "en": "A story or image that stands for something else."
+    },
+    "source": "https://dle.rae.es/alegor%C3%ADa"
+  },
+  {
+    "id": "metafora",
+    "word": "metáfora",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Uso de una palabra en sentido figurado por una semejanza implícita.",
+      "en": "A figurative use of a word based on an implied likeness."
+    },
+    "source": "https://dle.rae.es/met%C3%A1fora"
+  },
+  {
+    "id": "sinestesia",
+    "word": "sinestesia",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Figura que reúne impresiones de sentidos distintos, como una voz cálida.",
+      "en": "A figure that blends different senses, as in a warm voice."
+    },
+    "source": "https://dle.rae.es/sinestesia"
+  },
+  {
+    "id": "elipsis",
+    "word": "elipsis",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Omisión de palabras que el contexto permite recuperar.",
+      "en": "Leaving out words that the context supplies."
+    },
+    "source": "https://dle.rae.es/elipsis"
+  },
+  {
+    "id": "oximoron",
+    "word": "oxímoron",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Unión de términos opuestos, como silencio atronador.",
+      "en": "A pairing of opposing terms, as in deafening silence."
+    },
+    "source": "https://dle.rae.es/ox%C3%ADmoron"
+  },
+  {
+    "id": "aliteracion",
+    "word": "aliteración",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Repetición de sonidos para dar expresividad a una frase o verso.",
+      "en": "Repeated sounds that give a phrase or verse expressive force."
+    },
+    "source": "https://dle.rae.es/aliteraci%C3%B3n"
+  },
+  {
+    "id": "elegia",
+    "word": "elegía",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Poema que lamenta una muerte u otra desgracia.",
+      "en": "A poem mourning a death or another misfortune."
+    },
+    "source": "https://dle.rae.es/eleg%C3%ADa"
+  },
+  {
+    "id": "aforismo",
+    "word": "aforismo",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Frase breve que condensa un principio.",
+      "en": "A short saying that captures a principle."
+    },
+    "source": "https://dle.rae.es/aforismo"
+  },
+  {
+    "id": "epigrafe",
+    "word": "epígrafe",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Breve resumen que abre un capítulo.",
+      "en": "A concise summary placed at the start of a chapter."
+    },
+    "source": "https://dle.rae.es/ep%C3%ADgrafe"
+  },
+  {
+    "id": "epilogo",
+    "word": "epílogo",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Cierre de una obra que cuenta lo ocurrido después de la acción principal.",
+      "en": "The close of a work that tells what happened after the main events."
+    },
+    "source": "https://dle.rae.es/ep%C3%ADlogo"
+  },
+  {
+    "id": "glosa",
+    "word": "glosa",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Nota al margen que aclara un pasaje.",
+      "en": "A note in the margin that explains a passage."
+    },
+    "source": "https://dle.rae.es/glosa"
+  },
+  {
+    "id": "haiku",
+    "word": "haiku",
+    "language": "es",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Poema de tradición japonesa en tres versos de cinco, siete y cinco sílabas.",
+      "en": "A Japanese verse form traditionally rendered in three lines of five, seven and five syllables."
+    },
+    "source": "https://dle.rae.es/haiku"
+  },
+  {
+    "id": "komorebi",
+    "word": "komorebi",
+    "original": "木漏れ日",
+    "language": "ja-Latn",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Luz del sol que se cuela entre las ramas y las hojas.",
+      "en": "Sunlight filtering through branches and leaves."
+    },
+    "source": "https://kotobank.jp/word/%E6%9C%A8%E6%BC%8F%E3%82%8C%E6%97%A5-504918"
+  },
+  {
+    "id": "saudade",
+    "word": "saudade",
+    "language": "pt",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Afecto y pena al recordar a alguien o algo que falta.",
+      "en": "Fondness and sorrow at the memory of someone or something absent."
+    },
+    "source": "https://dicionario.priberam.org/pt-br/saudade"
+  },
+  {
+    "id": "sehnsucht",
+    "word": "Sehnsucht",
+    "language": "de",
+    "category": {
+      "es": "sustantivo",
+      "en": "noun"
+    },
+    "definition": {
+      "es": "Anhelo íntimo y doloroso de alguien o algo lejano.",
+      "en": "A deep, aching longing for someone or something far away."
+    },
+    "source": "https://www.duden.de/rechtschreibung/Sehnsucht"
+  }
+]

@@ -1,11 +1,9 @@
-import Section from "../Section";
-import SectionTitle from "../ui/SectionTitle";
 
 export default function Professional({ t }) {
   return (
     <>
-      <Section id="work">
-        <SectionTitle>{t.work}</SectionTitle>
+      <section id="work">
+        <h2>{t.work}</h2>
         {t.experience.map(job => (
           <article key={job.organization} className="job">
             <div className="period">{job.period}</div>
@@ -17,9 +15,9 @@ export default function Professional({ t }) {
             <ul>{job.responsibilities.map(item => <li key={item}>{item}</li>)}</ul>
           </article>
         ))}
-      </Section>
-      <Section id="skills">
-        <SectionTitle>{t.skills}</SectionTitle>
+      </section>
+      <section id="skills">
+        <h2>{t.skills}</h2>
         <div className="groups">
           {Object.entries(t.groups).map(([title, items]) => (
             <article key={title}>
@@ -36,7 +34,7 @@ export default function Professional({ t }) {
             </article>
           ))}
         </div>
-      </Section>
+      </section>
     </>
   );
 }

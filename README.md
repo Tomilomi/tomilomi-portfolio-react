@@ -1,6 +1,10 @@
 # Tomás Aparicio · Ingeniería en Sistemas
 
-[Portafolio bilingüe](https://tomilomi.github.io) desarrollado con React, Vite y CSS Modules. Para desarrollo local, ejecutar `npm ci` y `npm run dev`.
+[Portafolio bilingüe](https://tomilomi.github.io) desarrollado con React, Vite, CSS y CSS Modules. Con las dependencias del proyecto instaladas, usar `npm run dev`. La [guía de publicación](PUBLICACION.md) describe los medios disponibles y los pasos de revisión.
+
+## Composición
+
+La edición Professional Collage y Editorial Hybrid se configura en `src/styles/edition.css` y `src/styles/typography.css`. La apertura, el pliego y el cierre se componen en `src/App.jsx`. Los componentes de secciones reutilizan los datos bilingües de `src/data`. El tema, el idioma y el fondo elegido se conservan localmente. El diccionario selecciona una entrada por carga del documento. Las vistas públicas usan únicamente los medios incorporados de forma explícita.
 
 ## Actualización profesional bilingüe
 

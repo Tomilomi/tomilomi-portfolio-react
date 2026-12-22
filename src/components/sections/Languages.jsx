@@ -1,15 +1,7 @@
-import Section from "../Section";
-import SectionTitle from "../ui/SectionTitle";
-import styles from "./Languages.module.css";
+import Stamp from '../ui/Stamp'
 
-export default function Languages({ t }) {
-    return (
-        <Section>
-            <SectionTitle>{t.langSection}</SectionTitle>
-            <ul className={styles.list}>
-                <li>{t.lang1}</li>
-                <li>{t.lang2}</li>
-            </ul>
-        </Section>
-    );
+export default function Languages({t}){
+  return <section id="languages"><h2>{t.langSection}</h2><p>{t.lang1}</p><p>{t.lang2}</p>
+      <Stamp motif="bear"/>
+    </section>
 }
