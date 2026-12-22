@@ -13,7 +13,8 @@ export function useMotion(){
   const reveal = !limited
   useEffect(()=>{
     if (!reveal || !window.IntersectionObserver) return
-    const targets = document.querySelectorAll('main .leaf,main figure,#contact,.spread > section')
+    // Mantener estáticos los papeles de cada sección durante la entrada.
+    const targets = document.querySelectorAll('main .leaf,main figure,#contact,.spread > :is(#work,#skills,#projects) > h2')
     const observer = new IntersectionObserver(entries=>{
       for (const entry of entries) {
         if (!entry.isIntersecting) continue

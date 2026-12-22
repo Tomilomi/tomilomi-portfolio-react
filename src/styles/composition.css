@@ -96,7 +96,7 @@
   & #education:nth-child(n) {--mask:var(--torn);--stock-color:var(--aged)}
   & #languages:nth-child(n) {--pattern:var(--scrap-dots);--shape:var(--trim);--mask:none}
   & :is(#work,#projects,#skills,#tools) :where(article,#tools > div):nth-child(n)::after,& :is(#education,#languages):nth-child(n)::after {
-    background:url("./creases.svg") center/cover;
+    background:url("./creases.webp") center/cover;
     opacity:calc(.55 * var(--fold));
   }
 }
@@ -333,7 +333,7 @@
       box-shadow:inset 0 1px 1px #fff3,inset 0 -2px 3px #28140316,var(--flat-shadow);
     }
     &::after {
-      background:var(--seam),url("./creases.svg") 34% 36%/cover;
+      background:var(--seam),url("./creases.webp") 34% 36%/cover;
       opacity:calc(.62 * var(--fold));
     }
     &:nth-of-type(even)::after {background-position:68% 80%;background-size:135% auto}

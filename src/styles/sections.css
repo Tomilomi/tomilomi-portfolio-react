@@ -377,7 +377,7 @@ main[data-notes="1"] .job h3::before {display:none}
     }
     &::after {
       z-index:-1;
-      background:url("./creases.svg") top/100% auto;
+      background:url("./creases.webp") top/100% auto;
       opacity:calc(.45 * var(--fold));
       border:none;
       box-shadow:none;
