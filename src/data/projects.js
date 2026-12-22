@@ -5,7 +5,6 @@ export const projects = [
         keys: {
             summary: "dotnetSummary",
         },
-        preview: "https://raw.githubusercontent.com/Tomilomi/chat-collab-react/main/assets/login.png",
         links: [
             { labelKey: "backendRepo", url: "https://github.com/Tomilomi/chat-in-realtime-collab" },
             { labelKey: "frontendRepo", url: "https://github.com/Tomilomi/chat-collab-react" },
@@ -18,7 +17,6 @@ export const projects = [
         keys: {
             summary: "chatSummary",
         },
-        preview: null,
         links: [
             { labelKey: "backendRepo", url: "https://github.com/Tomilomi/chat-backend" },
             { labelKey: "frontendRepo", url: "https://github.com/Tomilomi/chat-react-front" },
@@ -31,7 +29,6 @@ export const projects = [
         keys: {
             summary: "catsSummary",
         },
-        preview: "https://raw.githubusercontent.com/Tomilomi/daily-cat/main/public/preview-darkmode.png",
         links: [
             { labelKey: "repoLabel", url: "https://github.com/Tomilomi/daily-cat" },
         ],
