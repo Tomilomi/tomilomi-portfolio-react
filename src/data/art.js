@@ -7,7 +7,7 @@ const local=(import.meta.env.DEV || import.meta.env.MODE==='laboratorio') &&
 
 const media=import.meta.glob([
   '../media/bear.svg',
-  '../media/{arcade,oak}.png',
+  '../media/{arcade,oak}.webp',
   '../media/{wallhaven-76pp9e.jpg,mascota.webp}',
 ],{eager:true,query:'?url',import:'default'})
 

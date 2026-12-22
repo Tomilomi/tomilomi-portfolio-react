@@ -124,7 +124,7 @@ figure:before,#contact:after {
   inset:0;
   pointer-events:none;
   z-index:-1;
-  background:url("./creases.svg") center top / 100% auto repeat-y;
+  background:url("./creases.webp") center top / 100% auto repeat-y;
   opacity:calc(var(--fold) * .72);
 }
 .theme1 :is(.leaf,.spread,#contact,[data-sheets=true] > section)::before {opacity:calc(var(--fold) * .3)}
@@ -237,7 +237,7 @@ figure:before,#contact:after {
     display:block;position:absolute;inset:0;z-index:-1;pointer-events:none;
   }
   & .scraps:before,& .scraps:after {
-    content:"";position:absolute;background:var(--grid),url("./creases.svg") center/cover #e6d7b4;
+    content:"";position:absolute;background:var(--grid),url("./creases.webp") center/cover #e6d7b4;
     box-shadow:var(--shade);width:44%;height:72%;top:-9px;left:1%;rotate:-4deg;
   }
   & .scraps:after {

@@ -11,3 +11,7 @@ body {margin:0}
 @media(max-width:900px){
   #root [data-illustrated=false] .opening .clippings {margin-top:24px}
 }
+
+/* Ocultar solo la barra del documento sin cambiar el desplazamiento nativo. */
+html {scrollbar-width:none}
+html::-webkit-scrollbar {display:none}

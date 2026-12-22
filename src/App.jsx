@@ -36,11 +36,11 @@ export default function App(){
       data-harmony="true" data-polish="true" data-flat="true" data-torn="true"
       data-transition="2" data-density="4" data-trophy="0" data-recognition="cup"
       data-motion={active} data-interactive="true" data-art="true" data-emphasis="true"
-      data-illustrated={!!paper.url} data-heraldry={!!asset('bear.svg')} data-oak={!!asset('oak.png')}
+      data-illustrated={!!paper.url} data-heraldry={!!asset('bear.svg')} data-oak={!!asset('oak.webp')}
       style={{'--ink':paper.ink,'--tint':paper.tint,'--photo':paper.url?'url("'+paper.url+'")':'none',
         '--bear-image':asset('bear.svg')&&'url("'+asset('bear.svg')+'")',
-        '--oak-image':asset('oak.png')&&'url("'+asset('oak.png')+'")',
-        '--arch-image':asset('arcade.png')&&'url("'+asset('arcade.png')+'")'}}>
+        '--oak-image':asset('oak.webp')&&'url("'+asset('oak.webp')+'")',
+        '--arch-image':asset('arcade.webp')&&'url("'+asset('arcade.webp')+'")'}}>
       {active.includes('H') && paper.url && <Wallpaper file={paper.url}/>}
       <Controls {...{lang,t,theme,setTheme,file,setFile}}/>
       <main id="portfolio" data-notes="3">
