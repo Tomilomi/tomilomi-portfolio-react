@@ -1,0 +1,12 @@
+# Se admite el rastreo para búsqueda, selección profesional y vistas previas.
+# Se solicita evitar la recolección de datos personales, el spam y la copia masiva.
+User-agent: *
+Allow: /
+
+# Entrenamiento de OpenAI. Quitar este grupo para volver a la regla general.
+User-agent: GPTBot
+Disallow: /
+
+# Entrenamiento de Anthropic. Quitar este grupo para volver a la regla general.
+User-agent: ClaudeBot
+Disallow: /

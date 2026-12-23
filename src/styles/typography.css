@@ -92,11 +92,11 @@
   & .signature {font-family:var(--personal-face)!important;font-style:var(--personal-style)!important}
   & .edition button {min-width:2.5em;min-height:2.4em}
   & figcaption,& .cv-print::before {font-size:var(--note-size)!important}
-  & #contact a,& .links a {
+  & #contact :is(a,button),& .links a {
     font:var(--medium) var(--body-size)/var(--compact) var(--sans)!important;
     text-decoration:underline 1px;text-underline-offset:.22em;
   }
-  & #contact a {color:var(--link-ink);padding-block:var(--label-gap)}
+  & #contact :is(a,button) {color:var(--link-ink);padding-block:var(--label-gap)}
   & .links a,& summary {color:var(--tag-ink);min-height:36px}
   & :is(a,summary):is(:hover,:focus-visible) {text-decoration:underline 2px;text-underline-offset:.22em}
   & :is(.degree,.pdf) {background:linear-gradient(-1deg,transparent 54%,var(--mark) 55% 92%,transparent 93%)}

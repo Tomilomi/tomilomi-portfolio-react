@@ -26,7 +26,7 @@ li+li,.job p,.links,section details{margin-top:8px}
 a,section summary{color:var(--accent);text-underline-offset:4px;cursor:pointer}
 a:hover{text-decoration-thickness:3px}
 
-#contact a{display:flex;align-items:center;gap:9px;padding:6px 0;font-size:.91rem}
+#contact :is(a,button){display:flex;align-items:center;gap:9px;padding:6px 0;font-size:.91rem}
 #contact svg{width:18px;height:18px;flex:none}
 .pdf{margin-top:10px;border-top:1px dashed var(--line)}
 .links{display:flex;gap:14px;flex-wrap:wrap}

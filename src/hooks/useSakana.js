@@ -9,7 +9,7 @@ export function useSakana(rootId, sakanaImg) {
             const link = document.createElement("link");
             link.id = cssId;
             link.rel = "stylesheet";
-            link.href = "https://cdn.jsdelivr.net/npm/sakana-widget@2.7.0/lib/sakana.min.css";
+            link.href = import.meta.env.BASE_URL + "vendor/sakana-widget/2.7.0/sakana.min.css";
             document.head.appendChild(link);
         }
 
@@ -29,7 +29,7 @@ export function useSakana(rootId, sakanaImg) {
         } else if (!document.getElementById(scriptId)) {
             const script = document.createElement("script");
             script.id = scriptId;
-            script.src = "https://cdn.jsdelivr.net/npm/sakana-widget@2.7.0/lib/sakana.min.js";
+            script.src = import.meta.env.BASE_URL + "vendor/sakana-widget/2.7.0/sakana.min.js";
             script.onload = init;
             document.body.appendChild(script);
         }

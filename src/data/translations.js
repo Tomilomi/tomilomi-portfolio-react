@@ -1,5 +1,7 @@
 export const translations = {
   es: {
+    showEmail: "Mostrar correo", writeEmail: "Escribir a", copyEmail: "Copiar correo",
+    emailCopied: "Correo copiado", emailManual: "Copiá el correo seleccionado manualmente.",
     summary: "Sobre mí", work: "Experiencia profesional", skills: "Competencias",
     status: "En desarrollo", academic: "Formación académica", nav: "Secciones",
     projects: "Proyectos seleccionados", education: "Formación académica",
@@ -12,6 +14,8 @@ export const translations = {
     darkBtn: "Modo oscuro", lightBtn: "Modo claro", downloadBtn: "Descargar CV", langBtn: "EN",
   },
   en: {
+    showEmail: "Show email", writeEmail: "Email", copyEmail: "Copy email address",
+    emailCopied: "Email copied", emailManual: "Copy the selected email address manually.",
     summary: "About me", work: "Professional experience", skills: "Skills",
     status: "In development", academic: "Coursework", nav: "Sections",
     projects: "Selected projects", education: "Education",
