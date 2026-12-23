@@ -229,13 +229,13 @@
 #root [data-stock] main {
   & :focus-visible {outline:3px solid var(--text);outline-offset:3px;scroll-margin-block:68px}
   & .edition button {min-height:38px;min-width:38px}
-  & #contact a {min-height:38px}
+  & #contact :is(a,button) {min-height:38px}
   & #projects :is(.links a,summary) {min-height:44px}
   & .spread .postage {pointer-events:none}
 }
 @media(max-width:600px) {
   #root [data-stock] main {
-    & .edition button,& #contact a {min-height:44px}
+    & .edition button,& #contact :is(a,button) {min-height:44px}
     & .edition button {min-width:44px}
     & .spread[data-sheets=true] #work .job strong {--photo-width:clamp(60px,20vw,88px);gap:8px}
     & .spread[data-sheets=true] #projects .print {min-width:78px}
