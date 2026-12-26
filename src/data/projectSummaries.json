@@ -1,0 +1,12 @@
+{
+  "es": {
+    "chat-dotnet": "Para moderar conversaciones en tiempo real, Chat Collab combina roles y controles de acceso con SignalR. El historial se consulta por páginas.",
+    "chat-realtime": "Para separar la interfaz de la gestión de mensajes, conecté un cliente React con una API en Node.js. Organicé el servidor en servicios y repositorios, con autenticación mediante JWT.",
+    "daily-cats": "Un proyecto pequeño para explorar la integración entre cliente y servidor. Una API en Express proporciona el GIF de gato del día."
+  },
+  "en": {
+    "chat-dotnet": "Chat Collab combines role-based access controls with SignalR to support real-time chat moderation. Users can browse older messages one page at a time.",
+    "chat-realtime": "To separate the interface from message handling, I connected a React client to a Node.js API. I organized the server into services and repositories and used JWT for authentication.",
+    "daily-cats": "A small project exploring client–server integration. An Express API serves a daily cat GIF."
+  }
+}

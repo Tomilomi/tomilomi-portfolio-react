@@ -10,6 +10,8 @@ La edición Professional Collage y Editorial Hybrid se configura en `src/styles/
 
 El sitio prioriza la experiencia en consultoría y diseño de soluciones. Los casos personales ilustran moderación, separación de responsabilidades e integración cliente-servidor.
 
-Para una futura conexión con CV Manager, componer resume-general en ambos idiomas en un entorno local. Proyectar solo los campos revisados de src/data/profile.json, conservando la distinción entre formación y práctica. Revisar por separado las traducciones de interfaz y los repositorios públicos. No copiar inventarios, credenciales ni directorios de salida completos.
+CV Manager genera localmente los datos ES y EN de src/data/profile.json, los resúmenes de src/data/projectSummaries.json por ID de galería y los dos PDF de public. Conservar las rutas de downloads.js. Mantener en React los textos de interfaz, las etiquetas, los enlaces y las galerías. Evitar editar a mano los recursos generados.
 
-Generar los dos PDF desde el modelo filtrado con nombre, titular, perfil, correo profesional, LinkedIn y GitHub. Comprobar A4, texto, enlaces y ATS contra ese mismo modelo. Mantener la ruta histórica en español y el sufijo _en para inglés. Verificar con npm ci, npm run lint y npm run build. El flujo de main publica dist en Tomilomi/tomilomi.github.io.
+Desde CV Manager ejecutar `./cv export portfolio` y `./cv sync portfolio --dry-run`. Revisar los textos y PDF antes de confirmar `./cv sync portfolio`. Comprobar con `./cv status portfolio`. Ante conflictos revisar las diferencias locales antes de continuar. No incorporar inventarios, configuraciones ni historiales externos.
+
+Ejecutar `npm run lint` y `npm run build`. Revisar / y /es/ con ambos temas, contacto ofuscado, descargas, canonical, hreflang, Open Graph y JSON-LD. La afiliación y las competencias proceden del perfil. Verificar manualmente la vigencia de los títulos, las descripciones y las tarjetas sociales estáticas. Publicar por PR mediante el workflow de main y comparar Pages con dist. Si falla, revertir mediante PR.
