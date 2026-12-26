@@ -1,6 +1,7 @@
 import './styles/global.css'
 import {translations} from './data/translations'
 import profile from './data/profile.json'
+import {structuredData} from './data/seo'
 import {asset,papers,initialPaper,mascot} from './data/art'
 import usePreference from './hooks/usePreference'
 import useLang from './hooks/useLang'
@@ -16,8 +17,8 @@ import Languages from './components/sections/Languages'
 import Projects from './components/sections/Projects'
 import Dictionary from './components/Dictionary'
 
-export default function App(){
-  const [lang,setLanguage]=usePreference('lang','en',['en','es'])
+export default function App({initialLang}){
+  const [lang,setLanguage]=usePreference('lang',initialLang,['en','es'])
   const [theme,setTheme]=usePreference('theme','light',['light','dark'])
   const [file,setFile]=usePreference('wallpaper',initialPaper.file,papers.map(p=>p.file))
   const paper=papers.find(p=>p.file===file)??initialPaper
@@ -27,6 +28,7 @@ export default function App(){
   useSakana('sakana-root',mascot)
 
   return <>
+    <script type="application/ld+json">{JSON.stringify(structuredData(lang,profile[lang]))}</script>
     {mascot && <div id="sakana-root"/>}
     <div className={`theme${theme==='dark'?1:0} texture0 shadow1 spacing1`}
       data-type="Editorial Hybrid" data-diversity="medium"
@@ -37,10 +39,7 @@ export default function App(){
       data-transition="2" data-density="4" data-trophy="0" data-recognition="cup"
       data-motion={active} data-interactive="true" data-art="true" data-emphasis="true"
       data-illustrated={!!paper.url} data-heraldry={!!asset('bear.svg')} data-oak={!!asset('oak.webp')}
-      style={{'--ink':paper.ink,'--tint':paper.tint,'--photo':paper.url?'url("'+paper.url+'")':'none',
-        '--bear-image':asset('bear.svg')&&'url("'+asset('bear.svg')+'")',
-        '--oak-image':asset('oak.webp')&&'url("'+asset('oak.webp')+'")',
-        '--arch-image':asset('arcade.webp')&&'url("'+asset('arcade.webp')+'")'}}>
+    >
       {active.includes('H') && paper.url && <Wallpaper file={paper.url}/>}
       <Controls {...{lang,t,theme,setTheme,file,setFile}}/>
       <main id="portfolio" data-notes="3">

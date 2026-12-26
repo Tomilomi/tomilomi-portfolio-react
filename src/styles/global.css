@@ -40,3 +40,8 @@ html::-webkit-scrollbar {display:none}
     min-height:calc(2.6em + 2 * var(--label-gap));
   }
 }
+
+/* Los enlaces y los detalles nativos siguen disponibles sin JavaScript. */
+@media (scripting: none) {
+  #root nav button, #root #contact .email-row {display:none}
+}

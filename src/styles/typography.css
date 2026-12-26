@@ -38,7 +38,7 @@
   font:var(--normal) var(--body-size)/var(--leading) var(--sans);
   letter-spacing:normal;
 }
-#root [data-type].theme1 main[data-notes] {
+html[data-theme=dark] #root [data-type] main[data-notes] {
   --mark:color-mix(in srgb,var(--ochre,#efba62) calc(20% * var(--marker)),transparent);
 }
 #root [data-type="Editorial Hybrid"] main[data-notes] {
@@ -84,13 +84,13 @@
   & .subtitle {font:var(--medium) var(--sub-size)/var(--compact) var(--personal-face)}
   & .job > strong {font:var(--bold) var(--sub-size)/var(--compact) var(--serif)!important}
   & .job > b {font:var(--medium) var(--body-size)/var(--compact) var(--sans)}
-  & :is(.period,small,figcaption,.signature,.edition button,summary) {
+  & :is(.period,small,figcaption,.signature,.edition a,summary) {
     font:var(--medium) var(--meta-size)/var(--compact) var(--mono)!important;
     letter-spacing:var(--fine)!important
   }
   & .period {color:var(--muted)}
   & .signature {font-family:var(--personal-face)!important;font-style:var(--personal-style)!important}
-  & .edition button {min-width:2.5em;min-height:2.4em}
+  & .edition a {min-width:2.5em;min-height:2.4em}
   & figcaption,& .cv-print::before {font-size:var(--note-size)!important}
   & #contact :is(a,button),& .links a {
     font:var(--medium) var(--body-size)/var(--compact) var(--sans)!important;
