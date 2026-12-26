@@ -200,7 +200,7 @@
 }
 #root > [data-transition="2"]::after {
   content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
-  background:linear-gradient(134deg,#dcb47b1c,transparent 54%,#0003),url("./fibers.svg");
+  background:linear-gradient(134deg,#dcb47b1c,transparent 54%,#0003);
   opacity:.4;
 }
 #root > [data-stock] main {
