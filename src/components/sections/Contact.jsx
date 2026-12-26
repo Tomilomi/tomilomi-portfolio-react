@@ -1,4 +1,5 @@
 import {useRef,useState} from 'react'
+import {profiles} from '../../data/seo'
 import {downloads} from '../../data/downloads'
 import {EmailIcon,LinkedInIcon,GitHubIcon} from '../ui/Icons'
 
@@ -52,11 +53,11 @@ function Email({t}) {
 
 export default function Contacts({t,lang,stamp}) {
   const [press,mark] = useState(0)
-  return <section id="contact">
+  return <section id="contact" tabIndex={-1}>
     <h2>{t.contact}</h2>
     <Email t={t}/>
-    <a href="https://www.linkedin.com/in/tomas-aparicio/"><LinkedInIcon/>LinkedIn · tomas-aparicio</a>
-    <a href="https://github.com/Tomilomi"><GitHubIcon/>GitHub · Tomilomi</a>
+    <a href={profiles.linkedin}><LinkedInIcon/>LinkedIn · tomas-aparicio</a>
+    <a href={profiles.github}><GitHubIcon/>GitHub · Tomilomi</a>
     <a className="pdf" href={downloads[lang]} download onClick={stamp ? ()=>mark(n=>n+1) : undefined}>
       <span aria-hidden="true">↓</span> {t.downloadBtn}
       {stamp && press>0 && <span key={press} className="cv-print" aria-hidden="true"

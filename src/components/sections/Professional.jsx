@@ -2,7 +2,7 @@
 export default function Professional({ t }) {
   return (
     <>
-      <section id="work">
+      <section id="work" tabIndex={-1}>
         <h2>{t.work}</h2>
         {t.experience.map(job => (
           <article key={job.organization} className="job">
@@ -16,7 +16,7 @@ export default function Professional({ t }) {
           </article>
         ))}
       </section>
-      <section id="skills">
+      <section id="skills" tabIndex={-1}>
         <h2>{t.skills}</h2>
         <div className="groups">
           {Object.entries(t.groups).map(([title, items]) => (

@@ -1,5 +1,10 @@
 /* Edición aprobada. Las variables son proporciones salvo las distancias en px. */
 #root > [data-interactive] {
+  --ink:#352519; --tint:#ef8e4c; --word-scale:1;
+  --photo:url('../media/wallhaven-76pp9e.jpg');
+  --bear-image:url('../media/bear.svg');
+  --oak-image:url('../media/oak.webp');
+  --arch-image:url('../media/arcade.webp');
   --type-scale:1; --leading:1.55; --space-scale:1; --variety:.65;
   --level:.58; --strength:1; --rate:1; --tear:.8; --print:.42;
   --overlap:.6; --fiber:.45; --fold:.4; --marker:.65;

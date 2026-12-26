@@ -1,9 +1,11 @@
+import useHydrated from '../hooks/useHydrated'
 import entries from '../data/lexicon.json'
 
-const entry=entries[Math.floor(Math.random()*entries.length)]
+const randomEntry=entries[Math.floor(Math.random()*entries.length)]
 
 export default function Dictionary({lang}) {
-  return <dl className="lexical" lang={lang} style={{'--word-scale':1}}>
+  const entry=useHydrated() ? randomEntry : entries[0]
+  return <dl className="lexical" lang={lang}>
     <dt>
       <dfn lang={entry.language}>{entry.word}</dfn>
       <em>{entry.category[lang]}</em>

@@ -1,4 +1,6 @@
 import {useState} from 'react'
+import useHydrated from '../hooks/useHydrated'
+import {paths} from '../data/seo'
 import Contacts from './sections/Contact'
 import {asset} from '../data/art'
 
@@ -18,14 +20,19 @@ function ProfileText({text,lang}) {
 function Language({lang,change}) {
   return <div className="edition" role="group" aria-label={lang==='es'?'Idioma':'Language'}>
     {['es','en'].map((code,i)=>
-      <button key={code} lang={code} aria-label={i?'English':'Español'}
-        aria-pressed={lang===code} onClick={()=>change(i)}>{code.toUpperCase()}</button>
+      <a key={code} href={paths[code]} hrefLang={code} lang={code} aria-label={i?'English':'Español'}
+        aria-current={lang===code?'page':undefined} onClick={event=>{
+          if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return
+          event.preventDefault()
+          change(i)
+        }}>{code.toUpperCase()}</a>
     )}
   </div>
 }
 
 
 export default function Opening({t,lang,setLanguage,active,file}){
+  const ready=useHydrated()
   const [turn,turnBear]=useState(0)
   return <div className="opening">
       <div className="scraps" aria-hidden="true"><i/><i/></div>
@@ -43,7 +50,7 @@ export default function Opening({t,lang,setLanguage,active,file}){
         </svg>
         {asset("bear.svg") && <button className="bear-toggle"
           aria-label={lang==='es'?'Girar el oso heráldico':'Tilt the heraldic bear'}
-          onClick={()=>turnBear(n=>n+1)} disabled={!active.includes('M')}>
+          onClick={()=>turnBear(n=>n+1)} disabled={!ready||!active.includes('M')}>
           <i key={turn} className="bear" aria-hidden="true" data-turn={turn>0} onAnimationEnd={()=>turnBear(0)}/>
         </button>}
       </div>

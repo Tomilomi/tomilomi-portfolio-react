@@ -208,35 +208,35 @@
   --accent:color-mix(in srgb,var(--ink) 52%,#141719);
   --text:#181918;
 }
-#root > [data-stock].theme1 main {
+html[data-theme=dark] #root > [data-stock] main {
   --paper:color-mix(in srgb,#17191c 86%,var(--ink));
   --note:color-mix(in srgb,#292826 90%,var(--tint));
   --red:#ffbca1;--text:#fff8eb;
   --accent:color-mix(in srgb,var(--tint) 16%,#fff9e9);
   --wash:rgb(236 178 65 / calc(.15 * var(--marker)));
 }
-#root > [data-stock].theme1 main[data-notes] .spread[data-sheets=true] {
+html[data-theme=dark] #root > [data-stock] main[data-notes] .spread[data-sheets=true] {
   --scrap-wash:color-mix(in srgb,var(--paper),#654833 calc(64% * var(--scrap-materials)));
   --scrap-blue:color-mix(in srgb,var(--paper),#244a54 calc(72% * var(--scrap-materials)));
   --scrap-dots:radial-gradient(circle,color-mix(in srgb,#ffedbf calc(18% * var(--scrap-halftone)),transparent) 1px,transparent 1.3px) 0 0/5px 5px;
   --ruled:repeating-linear-gradient(transparent 0 24px,#bad7e51f 24px 25px);
   & :is(#work,#projects,#skills,#tools) :where(article,#tools > div):nth-child(n)::after,& :is(#education,#languages):nth-child(n)::after {opacity:calc(.22 * var(--fold))}
 }
-#root > [data-stock="Mixed Media"].theme1 main[data-notes] .spread[data-sheets=true] {
+html[data-theme=dark] #root > [data-stock="Mixed Media"] main[data-notes] .spread[data-sheets=true] {
   --kraft:var(--scrap-wash);--card:var(--scrap-blue);
   --aged:color-mix(in srgb,var(--paper),#4a4032 calc(76% * var(--scrap-materials)));
 }
 #root [data-stock] main {
   & :focus-visible {outline:3px solid var(--text);outline-offset:3px;scroll-margin-block:68px}
-  & .edition button {min-height:38px;min-width:38px}
+  & .edition a {min-height:38px;min-width:38px}
   & #contact :is(a,button) {min-height:38px}
   & #projects :is(.links a,summary) {min-height:44px}
   & .spread .postage {pointer-events:none}
 }
 @media(max-width:600px) {
   #root [data-stock] main {
-    & .edition button,& #contact :is(a,button) {min-height:44px}
-    & .edition button {min-width:44px}
+    & .edition a,& #contact :is(a,button) {min-height:44px}
+    & .edition a {min-width:44px}
     & .spread[data-sheets=true] #work .job strong {--photo-width:clamp(60px,20vw,88px);gap:8px}
     & .spread[data-sheets=true] #projects .print {min-width:78px}
     & .spread[data-sheets=true] #projects .links {gap:9px}
@@ -266,7 +266,7 @@
   --lifted:1px 2px 2px var(--shadow-ink),3px 7px 12px #140e0b29;
   --flat-shadow:1px 2px 2px var(--shadow-ink);
   background-color:var(--ground);
-  &.theme1 {
+  html[data-theme=dark] & {
     --ground:color-mix(in srgb,var(--ink) 21%,#0d1012);
     --sheet:color-mix(in srgb,var(--ink) 18%,#29282a);
     --secondary:color-mix(in srgb,var(--ink) 38%,#39494a);
@@ -288,7 +288,7 @@
     --rule-color:color-mix(in srgb,var(--text) 32%,transparent);
     color:var(--text);
   }
-  &.theme1 main[data-notes] {
+  html[data-theme=dark] & main[data-notes] {
     --text:#fbf4e6;
     --accent:color-mix(in srgb,#fff5df 88%,var(--tint));
     --note:color-mix(in srgb,var(--sheet) 85%,var(--ochre));
@@ -387,7 +387,7 @@
   --card:color-mix(in srgb,var(--sheet),var(--secondary) calc(91% * var(--scrap-materials)));
   --aged:color-mix(in srgb,var(--sheet),var(--tint) calc(24% * var(--scrap-materials)));
 }
-#root [data-organic="Harmonized Hybrid"][data-stock="Mixed Media"].theme1 main[data-notes] .spread[data-sheets=true] {
+html[data-theme=dark] #root [data-organic="Harmonized Hybrid"][data-stock="Mixed Media"] main[data-notes] .spread[data-sheets=true] {
   --kraft:color-mix(in srgb,var(--sheet),#5f452e calc(76% * var(--scrap-materials)));
   --aged:color-mix(in srgb,var(--sheet),var(--ochre) calc(15% * var(--scrap-materials)));
   --light:linear-gradient(145deg,#fff1,transparent 25%,#0001);
@@ -567,7 +567,7 @@
   & em {font-size:.94em;color:var(--oxide)}
   & dd {margin:.35em 0 0;text-wrap:pretty}
 }
-#root [data-personal].theme1 main .lexical {
+html[data-theme=dark] #root [data-personal] main .lexical {
   --cut-stock:color-mix(in srgb,var(--linen) 82%,#af9974);
 }
 #root [data-personal] main {

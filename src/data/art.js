@@ -3,7 +3,7 @@ import palette from './papers.json'
 // El laboratorio sirve también las galerías privadas, solo en loopback.
 const local=(import.meta.env.DEV || import.meta.env.MODE==='laboratorio') &&
   import.meta.env.VITE_LOCAL_ART==='1' &&
-  ['127.0.0.1','localhost'].includes(location.hostname)
+  (import.meta.env.SSR || ['127.0.0.1','localhost'].includes(location.hostname))
 
 const media=import.meta.glob([
   '../media/bear.svg',

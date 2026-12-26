@@ -10,3 +10,5 @@ Disallow: /
 # Entrenamiento de Anthropic. Quitar este grupo para volver a la regla general.
 User-agent: ClaudeBot
 Disallow: /
+
+Sitemap: https://tomilomi.github.io/sitemap.xml

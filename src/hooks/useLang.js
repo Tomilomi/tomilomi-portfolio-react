@@ -1,3 +1,4 @@
+import {metadata,paths} from '../data/seo'
 import {useLayoutEffect, useRef} from 'react'
 
 // Mantener una sola copia accesible y anclar la línea visible antes del cambio.
@@ -8,7 +9,17 @@ export default function useLang(lang, motion, setLanguage) {
   useLayoutEffect(()=>{
     document.documentElement.lang=lang
     const page=document.querySelector('#root main')
-    document.title=lang==='es'?'Tomás Aparicio | Ingeniería en Sistemas':'Tomás Aparicio | Systems Engineering'
+    const {title,description,url,og}=metadata(lang)
+    document.title=title
+    document.querySelector('meta[name="description"]').content=description
+    document.querySelector('link[rel="canonical"]').href=url
+    for (const [key,value] of Object.entries(og)) {
+      const tag=document.querySelector('meta[property="og:'+key+'"]')
+      if(tag) tag.content=value
+    }
+    if(location.pathname!==paths[lang]){
+      history.replaceState(history.state,'',paths[lang]+location.search+location.hash)
+    }
     if(pending.current){
       const {anchor,top}=pending.current
       pending.current=null

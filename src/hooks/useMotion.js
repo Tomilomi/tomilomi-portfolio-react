@@ -1,6 +1,6 @@
 import { useEffect, useSyncExternalStore } from 'react'
 
-const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
+const reduced = globalThis.window?.matchMedia('(prefers-reduced-motion: reduce)')
 function subscribe(notify) {
   reduced.addEventListener('change',notify)
   return () => reduced.removeEventListener('change',notify)
@@ -8,7 +8,7 @@ function subscribe(notify) {
 
 
 export function useMotion(){
-  const limited = useSyncExternalStore(subscribe,()=>reduced.matches)
+  const limited = useSyncExternalStore(subscribe,()=>reduced.matches,()=>false)
   const active = limited ? '' : 'ABCDEGIFHJKLM'
   const reveal = !limited
   useEffect(()=>{
